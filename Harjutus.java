@@ -1,6 +1,6 @@
 import java.util.Scanner; // 1. Toome sisse Scanner tööriista, et saaksime kasutajalt sisendit küsida
 
-public class Harjutus {
+public class Harjutus1 {
 
     public static void main(String[] args) {
         // 2. Loome lugeja, mis loeb klaviatuurilt (System.in):
